@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Ejercicio 13 - Curriculum con elementos semánticos</title>
+  <style>
+    nav ul { list-style: none; padding-left: 0; display: flex; gap: 10px; }
+    nav a { text-decoration: none; }
+    figure { float: right; margin: 6px 0 10px 10px; text-align: center; }
+    img.foto { width: 140px; height: auto; border: 1px solid #ccc; border-radius: 6px; }
+    article { overflow: auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Curriculum Vitae</h1>
+    <nav>
+      <p>Ir a:</p>
+      <ul>
+        <li><a href="#datos">Datos</a></li>
+        <li><a href="#estudios">Estudios</a></li>
+        <li><a href="#idiomas">Idiomas</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <article>
+    <figure>
+      <img class="foto" src="fotos/Captura%20de%20pantalla%202025-11-17%20114816.png" alt="Foto de perfil" />
+      <figcaption style="font-size:12px; color:#666;">yo :)</figcaption>
+    </figure>
+
+    <section id="datos">
+      <h2>Datos personales</h2>
+      <ul>
+        <li>Nombre: Esteban</li>
+        <li>Edad: 17</li>
+        <li>Intereses: Informática, videojuegos</li>
+      </ul>
+    </section>
+
+    <section id="estudios">
+      <h2>Estudios</h2>
+      <ol>
+        <li>ESO - Instituto del barrio</li>
+        <li>1º DAM (en curso)</li>
+      </ol>
+    </section>
+
+    <section id="idiomas">
+      <h2>Idiomas</h2>
+      <ul style="list-style: circle;">
+        <li>Español</li>
+        <li>Inglés</li>
+      </ul>
+    </section>
+
+    <section id="experiencia">
+      <h2>Experiencia</h2>
+      <p>De momento sin experiencia laboral, pero con ganas de aprender.</p>
+    </section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <ul style="list-style: square;">
+        <li>Programación (empezando)</li>
+        <li>Trabajo en equipo</li>
+      </ul>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <dl>
+        <dt>Email</dt>
+        <dd><a href="mailto:estebangarciaespana33@gmail.com">estebangarciaespana33@gmail.com</a></dd>
+      </dl>
+    </section>
+  </article>
+
+  <footer>
+    <p>Autor: Estudiante de LMI — 2025</p>
+  </footer>
+</body>
+</html>

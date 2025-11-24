@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Ejercicio 14 - Horario con CSS</title>
+  <style>
+   
+    body { font-family: Verdana, Arial, sans-serif; }
+    h1 { font-size: 20px; }
+    table { width: 95%; border: 2px solid #333; border-collapse: collapse; }
+    caption { font-weight: bold; margin: 6px 0; }
+    th, td { border: 1px solid #666; padding: 5px; text-align: center; }
+    th { background: #fff7c2; }
+    .hora { background: #eee; font-weight: bold; text-align: left; }
+    .patio { background: #e8ffe8; font-style: italic; }
+
+    .asig-lmi { background:#ffd6e7; }
+    .asig-pi { background:#e0d6ff; }
+    .asig-si { background:#d6f4ff; }
+    .asig-prg { background:#d9ffd6; }
+    .asig-bd { background:#ffd6d6; }
+    .asig-edd { background:#ead6ff; }
+    .asig-ang { background:#d6fff7; }
+    .asig-free { background:#eceff3; color:#333; }
+  </style>
+</head>
+<body>
+  <h1>Horario del curso 2024-25</h1>
+
+  <table>
+    <caption>Horario semanal (con CSS)</caption>
+    <thead>
+      <tr>
+        <th class="hora">Franja horaria</th>
+        <th>Lunes</th>
+        <th>Martes</th>
+        <th>Miércoles</th>
+        <th>Jueves</th>
+        <th>Viernes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="hora">08:00 - 08:55</td>
+        <td class="asig-lmi">LMI</td>
+        <td class="asig-pi">PI</td>
+        <td class="asig-si">SI</td>
+        <td class="asig-si">SI</td>
+        <td class="asig-prg">PRG</td>
+      </tr>
+      <tr>
+        <td class="hora">08:55 - 09:50</td>
+        <td class="asig-lmi">LMI</td>
+        <td class="asig-ang">ANG.P.GS</td>
+        <td class="asig-si">SI</td>
+        <td class="asig-prg">PRG</td>
+        <td class="asig-prg">PRG</td>
+      </tr>
+      <tr>
+        <td class="hora">09:50 - 10:45</td>
+        <td class="asig-si">SI</td>
+        <td class="asig-edd">EDD</td>
+        <td class="asig-prg">PRG</td>
+        <td class="asig-prg">PRG</td>
+        <td class="asig-bd">BD</td>
+      </tr>
+      <tr>
+        <td class="hora">10:45 - 11:15</td>
+        <td class="patio" colspan="5">patio</td>
+      </tr>
+      <tr>
+        <td class="hora">11:15 - 12:10</td>
+        <td class="asig-si">SI</td>
+        <td class="asig-free">LIBRE</td>
+        <td class="asig-prg">PRG</td>
+        <td class="asig-bd">BD</td>
+        <td class="asig-bd">BD</td>
+      </tr>
+      <tr>
+        <td class="hora">12:10 - 13:05</td>
+        <td class="asig-prg">PRG</td>
+        <td class="asig-bd">BD</td>
+        <td class="asig-ang">ANG.P.GS</td>
+        <td class="asig-free">LIBRE</td>
+        <td class="asig-edd">EDD</td>
+      </tr>
+      <tr>
+        <td class="hora">13:05 - 14:00</td>
+        <td class="asig-prg">PRG</td>
+        <td class="asig-bd">BD</td>
+        <td class="asig-lmi">LMI</td>
+        <td class="asig-free">LIBRE</td>
+        <td class="asig-edd">EDD</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>

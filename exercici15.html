@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Ejercicio 15 - Currículum con CSS (básico)</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f7f7f7; margin: 0; }
+    header { background: #eaeaea; padding: 12px; border-bottom: 1px solid #ccc; }
+    h1 { margin: 0; }
+    nav ul { margin: 6px 0 0; padding-left: 18px; }
+    nav li { margin: 2px 0; }
+    a { color: #0645ad; }
+
+    main { padding: 12px; }
+    article { background: #fff; border: 1px solid #ccc; padding: 10px; }
+    section { margin-bottom: 10px; }
+    figure { float: right; margin: 4px 0 8px 8px; text-align: center; }
+    img.foto { width: 120px; height: auto; border: 1px solid #ccc; }
+    footer { text-align: center; color: #555; font-size: 13px; padding: 10px 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Curriculum Vitae</h1>
+    <nav>
+      <ul>
+        <li><a href="#datos">Datos</a></li>
+        <li><a href="#estudios">Estudios</a></li>
+        <li><a href="#idiomas">Idiomas</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <figure>
+        <img class="foto" src="fotos/Captura%20de%20pantalla%202025-11-17%20114816.png" alt="Foto de perfil" />
+        <figcaption style="font-size:12px; color:#666;">yo :)</figcaption>
+      </figure>
+
+      <section id="datos">
+        <h2>Datos personales</h2>
+        <ul>
+          <li>Nombre: Esteban</li>
+          <li>Edad: 17</li>
+          <li>Intereses: Informática, videojuegos</li>
+        </ul>
+      </section>
+
+      <section id="estudios">
+        <h2>Estudios</h2>
+        <ol>
+          <li>ESO - Instituto del barrio</li>
+          <li>1º DAM (en curso)</li>
+        </ol>
+      </section>
+
+      <section id="idiomas">
+        <h2>Idiomas</h2>
+        <ul>
+          <li>Español</li>
+          <li>Inglés</li>
+        </ul>
+      </section>
+
+      <section id="experiencia">
+        <h2>Experiencia</h2>
+        <p>De momento sin experiencia laboral, pero con ganas de aprender.</p>
+      </section>
+
+      <section id="habilidades">
+        <h2>Habilidades</h2>
+        <ul>
+          <li>Programación (empezando)</li>
+          <li>Trabajo en equipo</li>
+        </ul>
+      </section>
+
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <dl>
+          <dt>Email</dt>
+          <dd><a href="mailto:estebangarciaespana33@gmail.com">estebangarciaespana33@gmail.com</a></dd>
+        </dl>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <p>Autor: Estudiante de LMI — 2025</p>
+  </footer>
+</body>
+</html>
